@@ -1,0 +1,35 @@
+name: bingwa_sokoni_demo
+description: Bingwa Sokoni - Frontend Demo
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management - MANDATORY
+  provider: ^6.0.0
+
+  # Navigation - MANDATORY
+  go_router: ^12.0.0
+
+  # UI Components - All optional but recommended
+  flutter_svg: ^2.0.0
+  shimmer: ^3.0.0
+  smooth_page_indicator: ^1.1.0
+
+  # Local storage (for demo persistence)
+  shared_preferences: ^2.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
